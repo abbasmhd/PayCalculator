@@ -737,6 +737,9 @@
   </div>
 
   <footer class="pt-4 pb-2 text-center text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+    <p class="text-[11px] text-zinc-400 dark:text-zinc-500 mb-2 tabular-nums">
+      v{__APP_VERSION__} · {__APP_COMMIT__} · {__BUILD_DATE__}
+    </p>
     <p>
       The calculations in this app are estimates for information only. They are not financial, tax, or legal advice. Tax rates and thresholds used in these calculations may be out of date. Verify all figures against official sources such as the <a
         href="https://www.ato.gov.au/"
